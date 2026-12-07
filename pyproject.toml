@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ballsdex-wandering-trader"
+version = "2.0.0"
+description = "Wandering Tradesman package for Ballsdex 3.0+ with full Django Admin Panel support."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["wandering_trader*"]
